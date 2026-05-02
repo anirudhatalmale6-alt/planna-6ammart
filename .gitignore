@@ -1,0 +1,19 @@
+/vendor/
+/node_modules/
+/React/
+/.next/
+/__MACOSX/
+/User app and web/
+/User app and web changed files from V3.7 to V3.8/
+/6amMart v3.8 React Website.rar
+/6amMart v3.8 React Website/
+/.idea/
+/.DS_Store
+*.png
+*.rar
+/storage/*.key
+/.sixth/
+/tmp/
+.env
+.phpunit.result.cache
+.rnd

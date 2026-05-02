@@ -1,0 +1,15 @@
+{
+    "php.includePath": [
+        "${workspaceFolder}",
+        "${workspaceFolder}\\..",
+        "${workspaceFolder}\\..\\vendor",
+        "${workspaceFolder}\\..\\vendor\\laravel\\framework\\src",
+        "${workspaceFolder}\\..\\Modules"
+    ],
+    "intelephense.environment.includePaths": [
+        "..",
+        "../vendor",
+        "../vendor/laravel/framework/src",
+        "../Modules"
+    ]
+}
